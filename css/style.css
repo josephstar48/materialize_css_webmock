@@ -1,0 +1,26 @@
+/* Custom Styles for Materialize Mockups */
+
+/* Navbar */
+nav .brand-logo {
+  font-weight: bold;
+}
+
+nav ul li a.active {
+  font-weight: bold;
+  color: #ffc107 !important; /* gold */
+}
+
+/* Footer */
+footer a {
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+footer a:hover {
+  color: #ffc107;
+}
+
+footer a.active {
+  font-weight: bold;
+  color: #ffc107 !important;
+}
